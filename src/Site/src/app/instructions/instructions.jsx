@@ -33,7 +33,7 @@ const Instructions = () => {
 
           <nav className="instructions-index" aria-label="Table of Contents">
             <h2 className="instructions-index-heading">Table of Contents</h2>
-            <p className="instructions-paragraph">For any queries, mail <a href="mailto:darkglance.developer@gmail.com" className="instructions-link">darkglance.developer@gmail.com</a></p>
+            <p className="instructions-paragraph">For any queries, mail <a href="mailto:support@darkglance.in" className="instructions-link">support@darkglance.in</a></p>
             <ul className="instructions-index-list">
               <li><a href="#requirements" className="instructions-index-link">Requirements</a></li>
               <li>

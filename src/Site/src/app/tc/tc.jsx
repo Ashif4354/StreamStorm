@@ -102,7 +102,7 @@ const TermsAndConditions = () => {
           <p>
             For questions, legal notices, or permissions concerning these Terms &amp; Conditions, please contact:
             <br />
-            📧 <a href="mailto:darkglance.developer@gmail.com">darkglance.developer@gmail.com</a>
+            📧 <a href="mailto:support@darkglance.in">support@darkglance.in</a>
           </p>
         </section>
       </article>

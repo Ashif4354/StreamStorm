@@ -125,7 +125,7 @@ const PrivacyPolicy = () => {
           <p>
             If you have questions, feedback, or inquiries regarding this Privacy Policy or our observability practices, please reach out to:
             <br />
-            📧 <a href="mailto:darkglance.developer@gmail.com">darkglance.developer@gmail.com</a>
+            📧 <a href="mailto:support@darkglance.in">support@darkglance.in</a>
             <br />
             🐙 <a href="https://github.com/Ashif4354/StreamStorm" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
           </p>

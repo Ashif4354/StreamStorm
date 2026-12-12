@@ -3,6 +3,6 @@ Version: 4.3.0
 Section: utils
 Priority: optional
 Architecture: amd64
-Maintainer: Ashif (DarkGlance) <darkglance.developer@gmail.com>
+Maintainer: Ashif (DarkGlance) <streamstorm@darkglance.in>
 Depends: python3-pyqt5, python3-pyqt5.qtwebengine, python3-pyqt5.qtwebchannel, libqt5webkit5-dev, python3-xlib, scrot, python3-tk, python3-dev
 Description: StreamStorm - Bot to Spam messages on YouTube Live Stream Chat

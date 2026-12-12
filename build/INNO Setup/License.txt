@@ -21,6 +21,6 @@ Permission is hereby granted to any individual to view, use, and run the source 
 6. Any violations of this license will be considered a breach of the author's terms and may result in legal action.
 
 For collaborations, contributions, or licensing under different terms, contact:
-📧 darkglance.developer@gmail.com  
+📧 streamstorm@darkglance.in  
 
 All rights reserved.
